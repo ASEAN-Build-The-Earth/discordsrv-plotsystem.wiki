@@ -32,17 +32,18 @@ database:
 After installing the plugin and successfully connected to DiscordSRV, \
 a slash command will be added to the main guild configured by DiscordSRV.
 
-### `/`setup help
+<a name="setup-help"></a>
+**`/`setup help**
 
 Check error and warnings if the plugin is ready
 
-
-### `/`setup webhook `channel` `name`
+<a name="setup-webhook-channel"></a>
+**`/`setup webhook** `channel` `name`
 
 Setup the main webhook to track plot status in a forum channel
 
-
-### `/`setup showcase `channel` `name`
+<a name="setup-showcase-channel"></a>
+**`/`setup showcase** `channel` `name`
 
 Setup the webhook to showcase plot in a forum channel
 
@@ -57,7 +58,7 @@ Required webhook can be created by running the interactive subcommand provided v
 > **Do not create discord webhook by yourself**, the discord bot has to own the webhook \
 > in order for it to manage interactive message components.
 
-## [/setup webhook](#setup-webhook-channel-name)
+## [/setup webhook](#setup-webhook-channel)
 Run this command with a discord forum channel and provide the webhook's name.
 
 ### Forum Channel
@@ -86,7 +87,7 @@ embed-color:
   abandoned: "#aa8ed6" # Purple
 ```
 
-## [/setup showcase](#setup-webhook-channel-name)
+## [/setup showcase](#setup-showcase-channel)
 This is an optional webhook which can be run to config a forum channel to showcase finished plot.
 
 ## Notifications
@@ -136,6 +137,6 @@ plot-notification:
 
 ---
 
-To check if everything is working correctly after the configurations.
+To check if everything is working correctly aftenamer the configurations.
 1. Restart the server
 2. [`/setup help`](#setup-help) in your discord server
