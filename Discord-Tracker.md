@@ -2,8 +2,9 @@
 
 📌 Tracker for all created plot ID
 
-<img src="https://github.com/user-attachments/assets/5bbfb670-7c4a-4e6b-b659-1621e1c64194" width="420" title="Plot-System Tracker Thread" alt="Plot-System Tracker Thread"/>
+<img width="420" title="Plot-System Tracker Thread" alt="Plot-System Tracker Thread" src="https://github.com/user-attachments/assets/5bbfb670-7c4a-4e6b-b659-1621e1c64194"/>
 
+<img width="640" alt="Screenshot From 2025-07-10 18-59-17" src="https://github.com/user-attachments/assets/82e18b6e-c901-4570-83e0-b0dfe88f5e18" />
 
 > Note that plot that has never been claimed by anybody before will not be tracked.
 
@@ -11,6 +12,7 @@
 - Plot histories can be seen at the first message of each plot forum
 - In the forum, user can claim or abandon the plot. Reclaiming abandoned plot is also possible
 - Claimed plot will have an embed display sent to the thread chat with interaction buttons to help claim owner with their plot
+- Quick tips for the plot's owner can be seen by clicking the help button
 
 
 
@@ -23,11 +25,15 @@ Tracked status are hard-coded and are handled specifically by their use cases.
 
 ## Review Process
 
-<img width="512" alt="Reviewed Plot" src="https://github.com/user-attachments/assets/35602711-e21d-47a5-9429-3357f9ce1260" />
+<img height="124" alt="Rejected Plot" src="https://github.com/user-attachments/assets/cb671b6b-1f87-482b-b630-ca4197514cf1" />
+
+<img height="124" alt="Reviewed Plot" src="https://github.com/user-attachments/assets/35602711-e21d-47a5-9429-3357f9ce1260" />
+
 
 Review can be seen privately with the feedback button.
 
-<img width="428" alt="Rejected Plot" src="https://github.com/user-attachments/assets/82738ee6-263a-4d16-8ae8-60047168072f" />
+
+<img width="428" alt="Rejected Plot with review" src="https://github.com/user-attachments/assets/82738ee6-263a-4d16-8ae8-60047168072f" />
 
 
 ### ✅ Approving Plot
