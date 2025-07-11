@@ -4,7 +4,7 @@
 
 <img width="420" title="Plot-System Tracker Thread" alt="Plot-System Tracker Thread" src="https://github.com/user-attachments/assets/5bbfb670-7c4a-4e6b-b659-1621e1c64194"/>
 
-<img width="640" alt="Screenshot From 2025-07-10 18-59-17" src="https://github.com/user-attachments/assets/82e18b6e-c901-4570-83e0-b0dfe88f5e18" />
+<img width="420" alt="Screenshot From 2025-07-10 18-59-17" src="https://github.com/user-attachments/assets/82e18b6e-c901-4570-83e0-b0dfe88f5e18" />
 
 > Note that plot that has never been claimed by anybody before will not be tracked.
 
@@ -25,9 +25,9 @@ Tracked status are hard-coded and are handled specifically by their use cases.
 
 ## Review Process
 
-<img height="124" alt="Rejected Plot" src="https://github.com/user-attachments/assets/cb671b6b-1f87-482b-b630-ca4197514cf1" />
+<img height="96" alt="Rejected Plot" src="https://github.com/user-attachments/assets/cb671b6b-1f87-482b-b630-ca4197514cf1" />
 
-<img height="124" alt="Reviewed Plot" src="https://github.com/user-attachments/assets/35602711-e21d-47a5-9429-3357f9ce1260" />
+<img height="96" alt="Reviewed Plot" src="https://github.com/user-attachments/assets/35602711-e21d-47a5-9429-3357f9ce1260" />
 
 
 Review can be seen privately with the feedback button.
