@@ -23,6 +23,13 @@ Tracked status are hard-coded and are handled specifically by their use cases.
 
 ## Review Process
 
+<img width="512" alt="Reviewed Plot" src="https://github.com/user-attachments/assets/35602711-e21d-47a5-9429-3357f9ce1260" />
+
+Review can be seen privately with the feedback button.
+
+<img width="428" alt="Rejected Plot" src="https://github.com/user-attachments/assets/82738ee6-263a-4d16-8ae8-60047168072f" />
+
+
 ### ✅ Approving Plot
 
 <aside>
