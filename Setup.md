@@ -25,7 +25,27 @@ database:
 > *https://www.spigotmc.org/resources/discordsrv.18494/*
 
 </details>
+<details>
+<summary>A connector plugin that uses the <strong>API module</strong></summary>
 
+> Developing guide is yet to be writted, for now please refer to the main implementation on our fork of Plot-System.
+ 
+
+<h2>Plot-System Legacy V4.2.X</h2>
+
+Branch: https://github.com/ASEAN-Build-The-Earth/Plot-System/tree/legacy/4.2.X \
+Release: https://github.com/ASEAN-Build-The-Earth/Plot-System/releases/tag/v4.2.1
+
+<h2>Plot-System V5</h2>
+
+Branch: https://github.com/ASEAN-Build-The-Earth/Plot-System \
+Release: *ETA*
+
+</details>
+
+> [!NOTE]
+> Although this plugin is fully dependent from the main Plot-System plugin, it is entirely built on top of its event system. \
+> The plugin MIGHT be merge to Plot-System but that will probably be a new branch for it.
 
 ## Plugin Setup
 
