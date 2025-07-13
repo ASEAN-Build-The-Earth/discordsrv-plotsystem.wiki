@@ -1,6 +1,5 @@
-# Discord Tracker
-
-📌 Tracker for all created plot ID
+📌 Tracker are configured as discord webhook, hooking to a forum channel. \
+Plots will be tracked as individual thread in the channel with the first *Layout* message being the plot's information.
 
 <img width="420" title="Plot-System Tracker Thread" alt="Plot-System Tracker Thread" src="https://github.com/user-attachments/assets/5bbfb670-7c4a-4e6b-b659-1621e1c64194"/>
 
@@ -8,10 +7,9 @@
 
 > Note that plot that has never been claimed by anybody before will not be tracked.
 
-- Created plot will be tracked on discord at the *configured* forum
-- Plot histories can be seen at the first message of each plot forum
+- Plot histories can be seen at the layout message of each plot forum
 - In the forum, user can claim or abandon the plot. Reclaiming abandoned plot is also possible
-- Claimed plot will have an embed display sent to the thread chat with interaction buttons to help claim owner with their plot
+- Claimed plot will have an embed message sent to the thread with interaction buttons to help the claim's owner with their plot
 - Quick tips for the plot's owner can be seen by clicking the help button
 
 
@@ -25,71 +23,73 @@ Tracked status are hard-coded and are handled specifically by their use cases.
 
 ## Review Process
 
-<img height="96" alt="Rejected Plot" src="https://github.com/user-attachments/assets/cb671b6b-1f87-482b-b630-ca4197514cf1" />
+Reviewed plot can store a feedback message which can be provided by the API (e.g., by listening to in-game message and feed it to the API)
 
-<img height="96" alt="Reviewed Plot" src="https://github.com/user-attachments/assets/35602711-e21d-47a5-9429-3357f9ce1260" />
+It is more encourage to format the review into markdown format and provide additional image for said review. \
+This is possible using the slash command: **`/review`**.
 
-
-Review can be seen privately with the feedback button.
-
-
-<img width="428" alt="Rejected Plot with review" src="https://github.com/user-attachments/assets/82738ee6-263a-4d16-8ae8-60047168072f" />
-
-
-### ✅ Approving Plot
-
-<aside>
-⚠️ <strong>1 - 4 Screenshots is required to approve and archive a plot</strong>
-</aside>
-
-1. Approve the plot with in-game review book
-2. Send approved message for the plot
-3. Notification will be sent to notify owner of the approval reason
-    
-    > `Approved Notification`
-    > 
-    > 
-    > ![image.png](Plot-System%20Manual%201f796702bc8d801c8446e76364f6d03e/image%201.png)
-    > 
-4. **Archiving Plot**
-    
-    <aside>
-    🔵 **Approved plot must be archived and showcase to** **`#completed-plots` forum**
-    
-    run the command **`/review archive <ID> <True>`** To archive the given plot ID and edit the plot status as archived
-    
-    - Interactive response will be sent to ask for an image attachment
-        
-        ![image.png](Plot-System%20Manual%201f796702bc8d801c8446e76364f6d03e/image%202.png)
-        
-    - After successfully archived the plot, a showcase option will pop up
-        
-        ![image.png](Plot-System%20Manual%201f796702bc8d801c8446e76364f6d03e/image%203.png)
-        
-    - Press **`Showcase Now`**  And the archive process is **completed**!
-        
-        ![image.png](Plot-System%20Manual%201f796702bc8d801c8446e76364f6d03e/image%204.png)
-        
-    </aside>
-    
+<img width="480" alt="Reviews notification" src="https://github.com/user-attachments/assets/1e266008-a8f4-413f-a555-544133120ad8" /> 
 
 ---
 
-### 🟥 Rejecting Plot
+Reviewing each plot can be done in 2 methods:
 
-1. Reject the plot with in-game review book
-2. Send rejected reason for the plot
-3. Notification will be sent to notify owner of the rejected reason
-    
-    > `Rejected Notification`
-    > 
-    > 
-    > ![image.png](Plot-System%20Manual%201f796702bc8d801c8446e76364f6d03e/image%205.png)
-    > 
+### As a private button
+
+**`/`review edit** **`id`**: Edit new private feedback to the given plot **`id`**. \
+Using the slash command will trigger an interactive event to provide the feedback message.
+
+<table>
+  <tr>
+    <th>Feedback Review</th>
+    <th>Approved Review</th>
+    <th>Rejected Review</th>
+  </tr>
+  <tr>
+    <td><img height="128" alt="Feedback Review" src="https://github.com/user-attachments/assets/08c813e1-a22a-44df-96eb-728e539f874f" /></td>
+    <td><img height="128" alt="Approved Plot" src="https://github.com/user-attachments/assets/d255978b-9f78-4c23-b004-6b4269816343" /></td>
+    <td><img height="128" alt="Rejected Plot" src="https://github.com/user-attachments/assets/cb671b6b-1f87-482b-b630-ca4197514cf1" /></td>
+  </tr>
+</table>
+
+One private "Feedback Review" can be added to each claim as a button.
+
+The review can be added at any time, which will display in different style depending on the plot's status.
+
+> [!CAUTION]
+> Private review will **NOT** be functional if the claim's owner does not have their discord account linked. \
+> The button can only be interacted by the owner which reply an ephemeral (private) message to user.
+>
+> <img width="428" alt="Rejected Plot with review" src="https://github.com/user-attachments/assets/82738ee6-263a-4d16-8ae8-60047168072f" />
+
+### As a public review
+
+**`/`review edit** **`id`**: Send a review **publicly** in the plot's tracking thread
+
+> [!IMPORTANT]
+> Identical to providing private review but the message will be sent instantly after completing the slash command. \
+> May be use case-by-case by the reviewer's choice, or for people who does not have their discord account linked.
+
+### Archiving a Plot
+
+Completed plot can be mark as archived which will lock the thread and all of its interactions.
+
+> [!NOTE]
+> Currently archiving a plot require one or more archival image to be attached.
+>
+> <img width="360" alt="Archived Thread" src="https://github.com/user-attachments/assets/4dd7f3b0-f675-45f1-a3c4-c78764bbd3ff" />
+
+**`/`review archive** **`id`** **`override?`**: Archive the given plot ID and edit the plot status as archived
+
+- Interactive response will be sent to ask for an image attachment
+        
+- After successfully archived the plot, a showcase option will pop up
+        
+- If showcase channel and webhook is configured, will prompt whether to showcase the plot to its channel.
 
 ---
 
-### Manual Control
+## Manual Control
 
 🔵 **`/`plotctl archive** **`id`** **`override`**
 
